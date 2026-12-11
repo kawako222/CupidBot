@@ -1,5 +1,5 @@
 {
-  "last_sent": "2026-12-07",
+  "last_sent": "2026-12-11",
   "used_ids": [
     7,
     155,
@@ -15,7 +15,8 @@
     132,
     10,
     39,
-    82
+    82,
+    44
   ],
-  "last_tipo": "digital"
+  "last_tipo": "cuidado"
 }
